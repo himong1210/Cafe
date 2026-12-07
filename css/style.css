@@ -299,3 +299,63 @@ input[type="submit"] {
 .sns-box {
     width: 30%;
 }
+
+/* 모바일 버전 : 반응형 웹사이트 (responsive) */
+/* 미디어 쿼리 */
+@media(max-width : 600px) {
+    .page-title{
+        font-size: 2.5rem;
+    }
+    .page-header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+
+/* Header */
+.main-nav {
+    font-size: 1rem;
+    margin-top: 10px;
+    li{
+        margin: 0 20px;
+    }
+}
+/* Home */
+.home-content {
+    margin-top: 20%;
+}
+/* News */
+.news-contents {
+    flex-direction: column;
+}
+#news .page-title {
+    margin-top:  30px;
+}
+article,
+aside {
+    width: 100%;
+}
+aside{
+    margin-top: 60px;
+}
+.post-info {
+    margin-bottom: 30px;
+}
+.post-date {
+    width: 70px;
+    height: 70px;
+    font-size: 1rem;
+    span{
+        font-size: 0.875rem;
+        padding-top: 2px;
+    }
+}
+.post-cat{
+    font-size: 0.875rem;
+    margin-top: 10px;
+}
+.post-title,
+.post-cat {
+    margin-left: 80px;
+}
+}
